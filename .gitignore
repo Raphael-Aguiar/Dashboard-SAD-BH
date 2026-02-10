@@ -1,0 +1,18 @@
+# Bancos de dados gerados
+*.db
+
+# Configurações locais do VS Code
+launch.json
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Dados CSV (não versionar dados de saúde)
+*.csv
+
+# Sistema
+.DS_Store
+Thumbs.db
