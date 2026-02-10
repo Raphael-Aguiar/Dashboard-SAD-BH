@@ -2,7 +2,7 @@
 
 Scripts Python para processamento dos relatórios CSV exportados do **e-SUS Atenção Primária** (Ministério da Saúde), referentes ao **Serviço de Atenção Domiciliar de Belo Horizonte (SAD-BH)**.
 
-Este código foi desenvolvido como parte do Trabalho de Conclusão de Mestrado (TCM) de **Denise Valadão da Silveira Souza**, no Programa de Pós-Graduação em Saúde e Sociedade (MPGSS) da UFMG/Nescon, sob orientação do Prof. Raphael Aguiar.
+Este código foi desenvolvido como parte do Trabalho de Conclusão de Mestrado (TCM) de **Denise Valadão da Silveira Souza**, no Programa de Pós-Graduação em Saúde e Sociedade (MPGSS) da UFMG/Nescon, sob orientação do Prof. Raphael Augusto Teixeira de Aguiar.
 
 ## Contexto
 
