@@ -122,6 +122,10 @@ dados/
 
 > **Nota:** Os scripts processam apenas os CSVs do diretório informado (sem recursão em subpastas). Para processar todos os arquivos de todas as equipes, é necessário executar o script uma vez para cada pasta de equipe ou consolidar os CSVs em um único diretório.
 
+## Recálculo dos indicadores de 2024
+
+A pasta [`recalculo-2024/`](recalculo-2024/LEIA-ME.md) traz as consultas SQL e os programas que recalculam os indicadores do painel a partir dos relatórios, com as correções encontradas.
+
 ## Licença
 
 Este projeto é parte de um trabalho acadêmico do Programa de Pós-Graduação em Saúde e Sociedade (MPGSS) — UFMG/Nescon.
